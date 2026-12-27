@@ -319,7 +319,7 @@ Preset and Clear should not both be 1 at the same time, just as Set and Reset sh
 
 ## Chapter 14 in One Picture
 
-\`\`\`text
+```text
                      FEEDBACK
                          |
               +----------+----------+
@@ -345,6 +345,6 @@ Preset and Clear should not both be 1 at the same time, just as Set and Reset sh
                                                |
                                       COUNT OSCILLATOR
                                            CYCLES
-\`\`\`
+```
 
 *Notes written from my reading of Chapter Fourteen, “Feedback and Flip-Flops,” in* **Code: The Hidden Language of Computer Hardware and Software** *by Charles Petzold (2000 first edition).*
