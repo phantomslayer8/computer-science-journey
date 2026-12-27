@@ -263,7 +263,7 @@ The bits are identical. Only the interpretation changes. Binary digits represent
 
 ## Chapter 13 in One Picture
 
-\`\`\`text
+```text
                  SUBTRACTION
                       |
              AVOID BORROWING
@@ -291,6 +291,6 @@ The bits are identical. Only the interpretation changes. Binary digits represent
                                   |
                          SIGNED / UNSIGNED
                           + OVERFLOW
-\`\`\`
+```
 
 *Notes written from my reading of Chapter Thirteen, “But What About Subtraction?,” in* **Code: The Hidden Language of Computer Hardware and Software** *by Charles Petzold (2000 first edition).*
