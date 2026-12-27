@@ -50,6 +50,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 09 | **Bit by Bit by Bit** | [Explore notes →](Chapter-09-Bit-by-Bit-by-Bit.md) |
 | 10 | **Logic and Switches** | [Explore notes →](Chapter-10-Logic-and-Switches.md) |
 | 11 | **Gates (Not Bill)** | [Explore notes →](Chapter-11-Gates-Not-Bill.md) |
+| 12 | **A Binary Adding Machine** | [Explore notes →](Chapter-12-A-Binary-Adding-Machine.md) |
 
 ## 🔗 Read the book
 
