@@ -48,6 +48,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 07 | **Our Ten Digits** | [Explore notes →](Chapter-07-Our-Ten-Digits.md) |
 | 08 | **Alternatives to Ten** | [Explore notes →](Chapter-08-Alternatives-to-Ten.md) |
 | 09 | **Bit by Bit by Bit** | [Explore notes →](Chapter-09-Bit-by-Bit-by-Bit.md) |
+| 10 | **Logic and Switches** | [Explore notes →](Chapter-10-Logic-and-Switches.md) |
 
 ## 🔗 Read the book
 
