@@ -55,6 +55,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 14 | **Feedback and Flip-Flops** | [Explore notes →](Chapter-14-Feedback-and-Flip-Flops.md) |
 | 15 | **Bytes and Hex** | [Explore notes →](Chapter-15-Bytes-and-Hex.md) |
 | 16 | **An Assemblage of Memory** | [Explore notes →](Chapter-16-An-Assemblage-of-Memory.md) |
+| 17 | **Automation** | [Explore notes →](Chapter-17-Automation.md) |
 
 ## 🔗 Read the book
 
