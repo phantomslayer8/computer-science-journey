@@ -54,6 +54,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 13 | **But What About Subtraction?** | [Explore notes →](Chapter-13-But-What-About-Subtraction.md) |
 | 14 | **Feedback and Flip-Flops** | [Explore notes →](Chapter-14-Feedback-and-Flip-Flops.md) |
 | 15 | **Bytes and Hex** | [Explore notes →](Chapter-15-Bytes-and-Hex.md) |
+| 16 | **An Assemblage of Memory** | [Explore notes →](Chapter-16-An-Assemblage-of-Memory.md) |
 
 ## 🔗 Read the book
 
