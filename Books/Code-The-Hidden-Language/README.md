@@ -58,6 +58,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 17 | **Automation** | [Explore notes →](Chapter-17-Automation.md) |
 | 18 | **From Abaci to Chips** | [Explore notes →](Chapter-18-From-Abaci-to-Chips.md) |
 | 19 | **Two Classic Microprocessors** | [Explore notes →](Chapter-19-Two-Classic-Microprocessors.md) |
+| 20 | **ASCII and a Cast of Characters** | [Explore notes →](Chapter-20-ASCII-and-a-Cast-of-Characters.md) |
 
 ## 🔗 Read the book
 
