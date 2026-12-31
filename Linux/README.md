@@ -35,6 +35,7 @@ New to this section? Follow the notes in order:
 | 13 | [Resource Monitoring](Resource-Monitoring.md) | CPU, memory, disk usage, running processes, system activity, and basic process management |
 | 14 | [System Logs](System-Logs.md) | The `/var/log` directory, `journalctl`, `dmesg`, searching logs, and understanding log entries |
 | 15 | [Networking Fundamentals](Networking-Fundamentals.md) | IP addresses, ports, DNS, network interfaces, and essential Linux networking commands |
+| 16 | [Remote Management with SSH](Remote-Management-with-SSH.md) | SSH clients and servers, authentication, keys, remote connections, and basic configuration |
 
 ---
 
@@ -65,7 +66,8 @@ Linux/
 ├── Users-and-Groups.md
 ├── Resource-Monitoring.md
 ├── System-Logs.md
-└── Networking-Fundamentals.md
+├── Networking-Fundamentals.md
+└── Remote-Management-with-SSH.md
 ```
 
 ---
