@@ -61,6 +61,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 20 | **ASCII and a Cast of Characters** | [Explore notes →](Chapter-20-ASCII-and-a-Cast-of-Characters.md) |
 | 21 | **Get on the Bus** | [Explore notes →](Chapter-21-Get-on-the-Bus.md) |
 | 22 | **The Operating System** | [Explore notes →](Chapter-22-The-Operating-System.md) |
+| 23 | **Fixed Point, Floating Point** | [Explore notes →](Chapter-23-Fixed-Point-Floating-Point.md) |
 
 ## 🔗 Read the book
 
