@@ -32,6 +32,7 @@ New to this section? Follow the notes in order:
 | 10 | [Permissions and Ownership](Permissions-and-Ownership.md) | Read, write, and execute permissions, users, groups, ownership, octal modes, and `umask` |
 | 11 | [Package Management](Package-Management.md) | Software packages, package managers, APT, installing, updating, searching, and removing software |
 | 12 | [Users and Groups](Users-and-Groups.md) | User accounts, group membership, user identification, permissions, and basic `sudo` usage |
+| 13 | [Resource Monitoring](Resource-Monitoring.md) | CPU, memory, disk usage, running processes, system activity, and basic process management |
 
 ---
 
@@ -59,7 +60,8 @@ Linux/
 ├── Streams-Redirection-and-Pipes.md
 ├── Permissions-and-Ownership.md
 ├── Package-Management.md
-└── Users-and-Groups.md
+├── Users-and-Groups.md
+└── Resource-Monitoring.md
 ```
 
 ---
