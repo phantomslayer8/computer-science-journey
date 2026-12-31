@@ -28,6 +28,7 @@ New to this section? Follow the notes in order:
 | 06 | [Searching and Processing Text](Searching-and-Processing-Text.md) | Searching, counting, sorting, extracting, transforming, and processing text |
 | 07 | [Bash Configuration and Customization](Bash-Configuration-and-Customization.md) | Bash, configuration files, aliases, environment variables, and safe shell customisation |
 | 08 | [Bash Fundamentals](Bash-Fundamentals.md) | Shell variables, environment variables, special parameters, command history, and keyboard shortcuts |
+| 09 | [Streams, Redirection, and Pipes](Streams-Redirection-and-Pipes.md) | Standard streams, input and output redirection, pipes, `tee`, and combining streams |
 
 ---
 
@@ -51,7 +52,8 @@ Linux/
 ├── Reading-and-Viewing-Files.md
 ├── Searching-and-Processing-Text.md
 ├── Bash-Configuration-and-Customization.md
-└── Bash-Fundamentals.md
+├── Bash-Fundamentals.md
+└── Streams-Redirection-and-Pipes.md
 ```
 
 ---
