@@ -71,7 +71,8 @@ Linux/
 ├── Creating-Removing-and-Managing-Files.md
 ├── Reading-and-Viewing-Files.md
 ├── Searching-and-Processing-Text.md
-└── Bash-Configuration-and-Customization.md
+├── Bash-Configuration-and-Customization.md
+└── Bash-Fundamentals.md
 ```
 
 ---
