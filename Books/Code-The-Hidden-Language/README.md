@@ -60,6 +60,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 19 | **Two Classic Microprocessors** | [Explore notes →](Chapter-19-Two-Classic-Microprocessors.md) |
 | 20 | **ASCII and a Cast of Characters** | [Explore notes →](Chapter-20-ASCII-and-a-Cast-of-Characters.md) |
 | 21 | **Get on the Bus** | [Explore notes →](Chapter-21-Get-on-the-Bus.md) |
+| 22 | **The Operating System** | [Explore notes →](Chapter-22-The-Operating-System.md) |
 
 ## 🔗 Read the book
 
