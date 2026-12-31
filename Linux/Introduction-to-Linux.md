@@ -136,14 +136,16 @@ There are several ways to start using Linux. Choose an environment that fits you
 
 ## 7. Linux learning roadmap
 
-The roadmap below outlines the topics covered in this learning journey.
+The roadmap below follows the chapter order in this folder. Chapters 1–13 are covered by the notes above; the remaining topics are planned next.
 
-1. Understanding Linux
-2. Navigating the filesystem
-3. Creating, removing, and managing files
-4. Reading and viewing files
-5. Searching and processing text
-6. Understanding files and directories
+### Covered chapters
+
+1. Introduction to Linux
+2. Linux filesystem hierarchy
+3. Navigating the filesystem
+4. Creating, removing, and managing files
+5. Reading and viewing files
+6. Searching and processing text
 7. Bash configuration and customization
 8. Bash fundamentals
 9. Streams, redirection, and pipes
@@ -151,6 +153,9 @@ The roadmap below outlines the topics covered in this learning journey.
 11. Package management
 12. Users and groups
 13. Resource monitoring
+
+### Upcoming topics
+
 14. System logs
 15. Networking fundamentals
 16. Remote management
