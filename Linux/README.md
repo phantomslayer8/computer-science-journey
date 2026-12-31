@@ -31,6 +31,7 @@ New to this section? Follow the notes in order:
 | 09 | [Streams, Redirection, and Pipes](Streams-Redirection-and-Pipes.md) | Standard streams, input and output redirection, pipes, `tee`, and combining streams |
 | 10 | [Permissions and Ownership](Permissions-and-Ownership.md) | Read, write, and execute permissions, users, groups, ownership, octal modes, and `umask` |
 | 11 | [Package Management](Package-Management.md) | Software packages, package managers, APT, installing, updating, searching, and removing software |
+| 12 | [Users and Groups](Users-and-Groups.md) | User accounts, group membership, user identification, permissions, and basic `sudo` usage |
 
 ---
 
@@ -57,7 +58,8 @@ Linux/
 ├── Bash-Fundamentals.md
 ├── Streams-Redirection-and-Pipes.md
 ├── Permissions-and-Ownership.md
-└── Package-Management.md
+├── Package-Management.md
+└── Users-and-Groups.md
 ```
 
 ---
