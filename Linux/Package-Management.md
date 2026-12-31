@@ -88,7 +88,7 @@ This downloads the latest package information from configured repositories. It d
 sudo apt upgrade
 ```
 
-This installs available upgrades for installed packages, where possible without removing packages or installing new packages to complete the upgrade.
+This upgrades installed packages. APT may install new packages when they are needed as dependencies for an upgrade, but it will not remove currently installed packages as part of a normal `upgrade`. If an upgrade would require removing packages, those packages may be kept back.
 
 ### The usual sequence
 
