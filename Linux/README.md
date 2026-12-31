@@ -26,7 +26,8 @@ New to this section? Follow the notes in order:
 | 04 | [Creating, Removing, and Managing Files](Creating-Removing-and-Managing-Files.md) | Creating directories, handling timestamps, copying, moving, removing, and linking files |
 | 05 | [Reading and Viewing Files](Reading-and-Viewing-Files.md) | Displaying file contents with `cat`, `head`, and `tail`, using pagers, numbering lines, and editing files in the terminal |
 | 06 | [Searching and Processing Text](Searching-and-Processing-Text.md) | Searching, counting, sorting, extracting, transforming, and processing text |
-| 07 | [Bash Configuration and Customization](Bash-Configuration-and-Customization.md) | Bash, configuration files, aliases, environment variables, and safe shell customisation |\n| 08 | [Bash Fundamentals](Bash-Fundamentals.md) | Shell variables, environment variables, special parameters, command history, and keyboard shortcuts |
+| 07 | [Bash Configuration and Customization](Bash-Configuration-and-Customization.md) | Bash, configuration files, aliases, environment variables, and safe shell customisation |
+| 08 | [Bash Fundamentals](Bash-Fundamentals.md) | Shell variables, environment variables, special parameters, command history, and keyboard shortcuts |
 
 ### Full topic outline
 
