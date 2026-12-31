@@ -29,6 +29,7 @@ New to this section? Follow the notes in order:
 | 07 | [Bash Configuration and Customization](Bash-Configuration-and-Customization.md) | Bash, configuration files, aliases, environment variables, and safe shell customisation |
 | 08 | [Bash Fundamentals](Bash-Fundamentals.md) | Shell variables, environment variables, special parameters, command history, and keyboard shortcuts |
 | 09 | [Streams, Redirection, and Pipes](Streams-Redirection-and-Pipes.md) | Standard streams, input and output redirection, pipes, `tee`, and combining streams |
+| 10 | [Permissions and Ownership](Permissions-and-Ownership.md) | Read, write, and execute permissions, users, groups, ownership, octal modes, and `umask` |
 
 ---
 
@@ -53,7 +54,8 @@ Linux/
 ├── Searching-and-Processing-Text.md
 ├── Bash-Configuration-and-Customization.md
 ├── Bash-Fundamentals.md
-└── Streams-Redirection-and-Pipes.md
+├── Streams-Redirection-and-Pipes.md
+└── Permissions-and-Ownership.md
 ```
 
 ---
