@@ -129,7 +129,7 @@ Reads from standard input and translates, deletes, or squeezes characters. It do
 | `tr 'A-Z' 'a-z' < file.txt` | Converts uppercase letters to lowercase. |
 | `tr -d '0-9' < file.txt` | Deletes digits from the input. |
 | `tr -s ' ' < file.txt` | Squeezes repeated spaces into a single space. |
-| `tr ' ' '\\n' < words.txt` | Replaces spaces with newline characters. |
+| `tr ' ' '\n' < words.txt` | Replaces spaces with newline characters. |
 
 **Useful options:**
 
@@ -228,7 +228,7 @@ Linux commands become more useful when their output is passed to another command
 **Example — count repeated words in a file:**
 
 ```bash
-tr ' ' '\\n' < words.txt | sort | uniq -c
+tr ' ' '\n' < words.txt | sort | uniq -c
 ```
 
 This pipeline:
