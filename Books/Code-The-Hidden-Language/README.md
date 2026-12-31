@@ -62,6 +62,7 @@ Rather than treating a computer as a mysterious machine, it helps reveal how man
 | 21 | **Get on the Bus** | [Explore notes →](Chapter-21-Get-on-the-Bus.md) |
 | 22 | **The Operating System** | [Explore notes →](Chapter-22-The-Operating-System.md) |
 | 23 | **Fixed Point, Floating Point** | [Explore notes →](Chapter-23-Fixed-Point-Floating-Point.md) |
+| 24 | **Languages High and Low** | [Explore notes →](Chapter-24-Languages-High-and-Low.md) |
 
 ## 🔗 Read the book
 
