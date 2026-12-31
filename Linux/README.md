@@ -36,6 +36,7 @@ New to this section? Follow the notes in order:
 | 14 | [System Logs](System-Logs.md) | The `/var/log` directory, `journalctl`, `dmesg`, searching logs, and understanding log entries |
 | 15 | [Networking Fundamentals](Networking-Fundamentals.md) | IP addresses, ports, DNS, network interfaces, and essential Linux networking commands |
 | 16 | [Remote Management with SSH](Remote-Management-with-SSH.md) | SSH clients and servers, authentication, keys, remote connections, and basic configuration |
+| 17 | [File Transfer](File-Transfer.md) | SCP, rsync, remote file transfers, directory synchronization, and secure transfer practices |
 
 ---
 
@@ -67,7 +68,8 @@ Linux/
 ├── Resource-Monitoring.md
 ├── System-Logs.md
 ├── Networking-Fundamentals.md
-└── Remote-Management-with-SSH.md
+├── Remote-Management-with-SSH.md
+└── File-Transfer.md
 ```
 
 ---
