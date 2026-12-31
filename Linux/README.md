@@ -34,6 +34,7 @@ New to this section? Follow the notes in order:
 | 12 | [Users and Groups](Users-and-Groups.md) | User accounts, group membership, user identification, permissions, and basic `sudo` usage |
 | 13 | [Resource Monitoring](Resource-Monitoring.md) | CPU, memory, disk usage, running processes, system activity, and basic process management |
 | 14 | [System Logs](System-Logs.md) | The `/var/log` directory, `journalctl`, `dmesg`, searching logs, and understanding log entries |
+| 15 | [Networking Fundamentals](Networking-Fundamentals.md) | IP addresses, ports, DNS, network interfaces, and essential Linux networking commands |
 
 ---
 
@@ -63,7 +64,8 @@ Linux/
 ├── Package-Management.md
 ├── Users-and-Groups.md
 ├── Resource-Monitoring.md
-└── System-Logs.md
+├── System-Logs.md
+└── Networking-Fundamentals.md
 ```
 
 ---
