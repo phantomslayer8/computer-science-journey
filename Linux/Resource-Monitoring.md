@@ -131,6 +131,12 @@ Some useful process concepts:
 - **Background process:** runs without occupying the terminal prompt in the usual way.
 - **Process state:** indicates whether a process is running, sleeping, stopped, or in another state.
 
+### Process vs thread
+
+A **process** is a running program with its own virtual address space and resources. A **thread** is an execution path within a process. Threads in the same process share much of that process's memory and resources, while each thread has its own execution state and stack.
+
+A process can contain one or more threads. This distinction matters when monitoring applications because a tool may show process-level information or individual threads, depending on its options.
+
 A process listing can help you identify what is running and how much CPU or memory it is using.
 
 ## 6. `ps` — View processes
