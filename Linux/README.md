@@ -29,28 +29,6 @@ New to this section? Follow the notes in order:
 | 07 | [Bash Configuration and Customization](Bash-Configuration-and-Customization.md) | Bash, configuration files, aliases, environment variables, and safe shell customisation |
 | 08 | [Bash Fundamentals](Bash-Fundamentals.md) | Shell variables, environment variables, special parameters, command history, and keyboard shortcuts |
 
-### Full topic outline
-
-1. Linux foundations
-2. Filesystem hierarchy
-3. Filesystem navigation
-4. Creating, removing, and managing files
-5. Reading and viewing files
-6. Searching and processing text
-7. Bash configuration and customization
-8. Understanding files and directories
-9. Bash fundamentals
-10. Streams, redirection, and pipes
-11. Permissions and ownership
-12. Package management
-13. Users and groups
-14. Resource monitoring
-15. System logs
-16. Networking fundamentals
-17. Remote management
-18. File transfer
-19. Archiving and compression
-
 ---
 
 ## 🧰 Learning principles
