@@ -37,6 +37,7 @@ New to this section? Follow the notes in order:
 | 15 | [Networking Fundamentals](Networking-Fundamentals.md) | IP addresses, ports, DNS, network interfaces, and essential Linux networking commands |
 | 16 | [Remote Management with SSH](Remote-Management-with-SSH.md) | SSH clients and servers, authentication, keys, remote connections, and basic configuration |
 | 17 | [File Transfer](File-Transfer.md) | SCP, rsync, remote file transfers, directory synchronization, and secure transfer practices |
+| 18 | [Archiving and Compression](Archiving-and-Compression.md) | TAR archives, gzip, gunzip, ZIP, unzip, XZ, and safe extraction |
 
 ---
 
@@ -69,7 +70,8 @@ Linux/
 ├── System-Logs.md
 ├── Networking-Fundamentals.md
 ├── Remote-Management-with-SSH.md
-└── File-Transfer.md
+├── File-Transfer.md
+└── Archiving-and-Compression.md
 ```
 
 ---
