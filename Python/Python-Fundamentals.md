@@ -1341,14 +1341,14 @@ You have reached the end of the eight foundational topics.
 
 Before moving on, make sure you can explain these ideas in your own words:
 
-- [ ] What Python is and the basic path from source code to execution.
-- [ ] How variables refer to objects and how common data types differ.
-- [ ] Why `input()` returns a string and how `print()` formats output.
-- [ ] The difference between arithmetic, comparison, logical, membership, and identity operators.
-- [ ] How string indexing, slicing, immutability, and methods work.
-- [ ] Why floating-point results can have small precision differences.
-- [ ] What the basic built-in functions are used for.
-- [ ] How indentation, blocks, expressions, and statements shape Python code.
+- What Python is and the basic path from source code to execution.
+- How variables refer to objects and how common data types differ.
+- Why `input()` returns a string and how `print()` formats output.
+- The difference between arithmetic, comparison, logical, membership, and identity operators.
+- How string indexing, slicing, immutability, and methods work.
+- Why floating-point results can have small precision differences.
+- What the basic built-in functions are used for.
+- How indentation, blocks, expressions, and statements shape Python code.
 
 > **Keep the goal in mind:** Understanding the fundamentals matters more than memorizing every method or operator. You can always look up a function; the important skill is knowing what problem it helps solve.
 
@@ -1436,9 +1436,9 @@ print("Thank you for using the Text Analyzer!")
 
 ## Project Checklist
 
-- [ ] Personal Introduction Generator
-- [ ] Simple Calculator
-- [ ] Text Analyzer
+- Personal Introduction Generator
+- Simple Calculator
+- Text Analyzer
 
 **Notes:**
 - The calculator currently accepts integers and does not handle division by zero. Revisit these limitations when you study more Python.
