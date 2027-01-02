@@ -1219,5 +1219,5 @@ The important skill is understanding how each structure behaves and choosing the
 
 <p align="center">
   <strong>PYTHON DATA STRUCTURES · CHAPTER 03</strong><br>
-  <sub>Computer Science Journey · sagun-labs</sub>
+  <sub>Computer Science Journey · alex-labs</sub>
 </p>
