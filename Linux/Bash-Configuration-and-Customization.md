@@ -64,7 +64,7 @@ The file is located at:
 ~/.bashrc
 ```
 
-The `~` symbol represents your home directory. For example, if your home directory is `/home/sagun`, then `~/.bashrc` refers to `/home/sagun/.bashrc`.
+The `~` symbol represents your home directory. For example, if your home directory is `/home/learner`, then `~/.bashrc` refers to `/home/learner/.bashrc`.
 
 To view the file:
 
