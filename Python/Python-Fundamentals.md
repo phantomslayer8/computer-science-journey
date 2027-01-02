@@ -432,8 +432,8 @@ print(f"Next year, you will be {next_year}.")
 
 **Example run**
 ```text
-Enter your age: 16
-Next year, you will be 17.
+Enter your age: 20
+Next year, you will be 21.
 ```
 
 ```text
