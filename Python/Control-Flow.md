@@ -155,7 +155,7 @@ True
 Python supports chained comparisons. This lets you check multiple relationships in one expression.
 
 ~~~python
-age = 16
+age = 20
 
 print(10 < age < 20)
 print(10 <= age <= 16)
@@ -972,5 +972,5 @@ Control flow gives a program the ability to make decisions and repeat work. Cond
 
 <p align="center">
   <strong>PYTHON · CHAPTER 02 · CONTROL FLOW</strong><br>
-  <sub>Computer Science Journey · sagun-labs</sub>
+  <sub>Computer Science Journey · alex-labs</sub>
 </p>
