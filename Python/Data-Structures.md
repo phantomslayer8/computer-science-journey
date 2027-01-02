@@ -934,18 +934,18 @@ These are typical complexities, not guarantees for every situation. A tuple supp
 
 ## ✅ Chapter 3 · Knowledge Check
 
-- [ ] Explain what a data structure is and why programs use collections.
-- [ ] Compare lists, tuples, sets, and dictionaries.
-- [ ] Use positive and negative indexing and list slicing.
-- [ ] Explain common list methods.
-- [ ] Distinguish assigning a list from copying it.
-- [ ] Explain shared references in nested lists.
-- [ ] Describe tuple immutability, unpacking, and methods.
-- [ ] Use set uniqueness, membership, and mathematical operations.
-- [ ] Explain dictionary keys, values, views, and methods.
-- [ ] Use enumerate() and zip().
-- [ ] Distinguish mutable, immutable, and hashable objects.
-- [ ] Choose a suitable data structure for a problem.
+- Explain what a data structure is and why programs use collections.
+- Compare lists, tuples, sets, and dictionaries.
+- Use positive and negative indexing and list slicing.
+- Explain common list methods.
+- Distinguish assigning a list from copying it.
+- Explain shared references in nested lists.
+- Describe tuple immutability, unpacking, and methods.
+- Use set uniqueness, membership, and mathematical operations.
+- Explain dictionary keys, values, views, and methods.
+- Use enumerate() and zip().
+- Distinguish mutable, immutable, and hashable objects.
+- Choose a suitable data structure for a problem.
 
 ---
 
@@ -1009,10 +1009,10 @@ while True:
 
 **Checklist**
 
-- [ ] Add a contact.
-- [ ] Search for a contact by name.
-- [ ] Display all contacts.
-- [ ] Prevent empty names and phone numbers.
+- Add a contact.
+- Search for a contact by name.
+- Display all contacts.
+- Prevent empty names and phone numbers.
 
 **Limitation:** Contacts disappear when the program exits. File handling will let you save them permanently in a later chapter.
 
@@ -1102,11 +1102,11 @@ while True:
 
 **Checklist**
 
-- [ ] Add a student with a unique roll number.
-- [ ] Store the student's name.
-- [ ] Add marks to the student's list.
-- [ ] Display student details and marks.
-- [ ] Calculate the average when marks are available.
+- Add a student with a unique roll number.
+- Store the student's name.
+- Add marks to the student's list.
+- Display student details and marks.
+- Calculate the average when marks are available.
 
 **Limitation:** This beginner version does not yet include grade calculation, course management, or permanent storage.
 
@@ -1196,11 +1196,11 @@ while True:
 
 **Checklist**
 
-- [ ] Add a product with a unique code.
-- [ ] Store its name, quantity, and price.
-- [ ] Increase the stock quantity.
-- [ ] Display all products.
-- [ ] Calculate the total inventory value.
+- Add a product with a unique code.
+- Store its name, quantity, and price.
+- Increase the stock quantity.
+- Display all products.
+- Calculate the total inventory value.
 
 **Limitation:** This beginner version only adds stock; selling products, low-stock alerts, and transaction history can be added in later projects.
 
