@@ -169,7 +169,7 @@ You do not need to write a type declaration before assigning a value.
 ### Basic assignment
 
 ```python
-username = "sagun"
+username = "alex"
 attempts = 3
 ```
 
@@ -184,7 +184,7 @@ All three names refer to the same integer object.
 ### Multiple assignment (unpacking)
 
 ```python
-name, age, country = "Sagun", 16, "India"
+name, age, country = "Alex", 20, "Canada"
 ```
 
 The values are assigned from left to right.
@@ -219,7 +219,7 @@ A **data type** describes what kind of object a value is and what operations are
 Integers are whole numbers without a decimal point. Python integers can grow to very large sizes, limited by available memory.
 
 ```python
-age = 16
+age = 20
 temperature = -5
 large_number = 12345678901234567890
 
@@ -415,8 +415,8 @@ print("Welcome,", name)
 
 **Example run**
 ```text
-Enter your name: Sagun
-Welcome, Sagun
+Enter your name: Alex
+Welcome, Alex
 ```
 
 ### Why conversion matters
@@ -456,15 +456,15 @@ int("16") returns 16   <- integer
 An **f-string** lets you place expressions inside curly braces within a string. It is usually the clearest way to format values.
 
 ```python
-name = "Sagun"
-age = 16
+name = "Alex"
+age = 20
 
 print(f"My name is {name} and I am {age} years old.")
 ```
 
 **Output**
 ```text
-My name is Sagun and I am 16 years old.
+My name is Alex and I am 20 years old.
 ```
 
 ### Formatting numbers
@@ -501,8 +501,8 @@ An escape sequence begins with a backslash (`\`) and represents a special charac
 
 ```python
 print("First line\nSecond line")
-print("Name:\tSagun")
-print("A folder path: C:\\Users\\Sagun")
+print("Name:\tAlex")
+print("A folder path: C:\\Users\\Alex")
 print("He said, \"Hello!\"")
 ```
 
@@ -510,8 +510,8 @@ print("He said, \"Hello!\"")
 ```text
 First line
 Second line
-Name:   Sagun
-A folder path: C:\Users\Sagun
+Name:   Alex
+A folder path: C:\Users\Alex
 He said, "Hello!"
 ```
 
@@ -897,7 +897,7 @@ learn-by-building
 ### f-strings
 
 ```python
-name = "Sagun"
+name = "Alex"
 topic = "Python"
 
 print(f"{name} is learning {topic}.")
@@ -906,7 +906,7 @@ print(f"{name} is learning {topic}.")
 ### `.format()`
 
 ```python
-name = "Sagun"
+name = "Alex"
 topic = "Python"
 
 print("{} is learning {}.".format(name, topic))
@@ -917,7 +917,7 @@ print("{} is learning {}.".format(name, topic))
 This is an older formatting style that you may still encounter in existing code.
 
 ```python
-name = "Sagun"
+name = "Alex"
 topic = "Python"
 
 print("%s is learning %s." % (name, topic))
@@ -1100,7 +1100,7 @@ Returns the number of items in an object, such as the characters in a string or 
 ```python
 print(len("Python"))
 print(len([10, 20, 30]))
-print(len({"name": "Sagun", "age": 16}))
+print(len({"name": "Alex", "age": 16}))
 ```
 
 **Output**
@@ -1145,7 +1145,7 @@ The exact number is runtime-dependent. In CPython it is often related to the obj
 Checks whether an object is an instance of a given class or of a subclass of that class.
 
 ```python
-age = 16
+age = 20
 
 print(isinstance(age, int))
 print(isinstance("Python", str))
@@ -1234,7 +1234,7 @@ These two terms describe different parts of code.
 | Code | Description |
 |---|---|
 | `5 + 3` | Expression — evaluates to `8`. |
-| `name = "Sagun"` | Assignment statement — binds a name to a value. |
+| `name = "Alex"` | Assignment statement — binds a name to a value. |
 | `print("Hello")` | Expression statement — calls a function for its side effect. |
 
 Expressions can be used inside statements:
@@ -1449,5 +1449,5 @@ print("Thank you for using the Text Analyzer!")
 
 <p align="center">
   <strong>PYTHON FUNDAMENTALS · FOUNDATION 01</strong><br>
-  <sub>Computer Science Journey · sagun-labs</sub>
+  <sub>Computer Science Journey · alex-labs</sub>
 </p>
