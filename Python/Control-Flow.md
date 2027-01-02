@@ -939,26 +939,26 @@ print(f"\nFinal Score: {score}/3")
 Use this checklist to review the concepts before moving forward.
 
 ### Conditions and logic
-- [ ] Explain True, False, truthy, and falsy values.
-- [ ] Use comparison operators and chained comparisons.
-- [ ] Combine conditions with and, or, and not.
-- [ ] Understand short-circuit evaluation.
-- [ ] Write if, if-else, and if-elif-else statements.
-- [ ] Understand nested conditions.
-- [ ] Use basic match-case patterns.
+- Explain True, False, truthy, and falsy values.
+- Use comparison operators and chained comparisons.
+- Combine conditions with and, or, and not.
+- Understand short-circuit evaluation.
+- Write if, if-else, and if-elif-else statements.
+- Understand nested conditions.
+- Use basic match-case patterns.
 
 ### Loops and control
-- [ ] Explain the difference between for and while.
-- [ ] Iterate over strings and collections.
-- [ ] Use range() with one, two, and three arguments.
-- [ ] Understand nested loops.
-- [ ] Explain the difference between break, continue, and pass.
-- [ ] Explain when a loop's else block executes.
+- Explain the difference between for and while.
+- Iterate over strings and collections.
+- Use range() with one, two, and three arguments.
+- Understand nested loops.
+- Explain the difference between break, continue, and pass.
+- Explain when a loop's else block executes.
 
 ### Practice projects
-- [ ] Number Guessing Game
-- [ ] Student Grade Calculator
-- [ ] Quiz Application
+- Number Guessing Game
+- Student Grade Calculator
+- Quiz Application
 
 ---
 
